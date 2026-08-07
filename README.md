@@ -30,12 +30,11 @@
 me:
   role: "Final Year Computer Science Engineering Student"
   passion: "Building scalable, real-world full stack web applications"
-  currently_exploring: ["System Design", "Advanced DSA", "Cloud & DevOps"]
+  currently_exploring: ["MERN Stack", " DSA", ]
   loves:
-    - "Cracking tough DSA problems 🧩"
+    - "Cracking  DSA problems 🧩"
     - "Turning ideas into clean, production-ready code 🚀"
     - "Learning something new every single day 📚"
-  fun_mode: true
 ```
 
 - 🎓 Final Year **CSE** student, passionate about **Full Stack Development**
@@ -239,11 +238,7 @@ My personal **portfolio** showcasing my journey, skills, and work.
 
 <br/>
 
-## ⚡ Fun Fact
 
-> Did you know? The first computer "bug" was an actual **moth** found trapped in a Harvard Mark II relay in 1947 🦋 — proving that even hardware has debugging stories to tell!
-
-<br/>
 
 ## 💬 Quote
 
