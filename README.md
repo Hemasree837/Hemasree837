@@ -91,6 +91,26 @@ me:
 
 <table>
 <tr>
+  <td width="50%" valign="top">
+
+### 🏥 [Swastique eClinic](https://swastique-e-clinic-frontend.vercel.app/)
+
+**Tech Stack:** React • Spring Boot • MySQL
+
+A full-featured **healthcare appointment platform** connecting doctors and patients seamlessly.
+
+**Key Features**
+- 📅 Doctor appointment booking
+- 🩺 Doctor dashboard
+- 🧑‍⚕️ Patient dashboard
+- 🗓️ Leave management
+- 🔐 Authentication & authorization
+- 📱 Fully responsive design
+
+🔗 [**Live Demo**](https://swastique-e-clinic-frontend.vercel.app/) &nbsp;|&nbsp; 📦 GitHub Repository
+
+</td>
+<td width="50%" valign="top">
 <td width="50%" valign="top">
 
 ### 🛒 [ScoopCo](https://scoop-co-three.vercel.app/)
@@ -149,26 +169,6 @@ My personal **portfolio** showcasing my journey, skills, and work.
 🔗 [**Live Demo**](https://portfolio-lilac-two-hvd3zaqv9f.vercel.app/) &nbsp;|&nbsp; 📦 GitHub Repository
 
 </td>
-<td width="50%" valign="top">
-
-### 🏥 [Swastique eClinic](https://swastique-e-clinic-frontend.vercel.app/)
-
-**Tech Stack:** React • Spring Boot • MySQL
-
-A full-featured **healthcare appointment platform** connecting doctors and patients seamlessly.
-
-**Key Features**
-- 📅 Doctor appointment booking
-- 🩺 Doctor dashboard
-- 🧑‍⚕️ Patient dashboard
-- 🗓️ Leave management
-- 🔐 Authentication & authorization
-- 📱 Fully responsive design
-
-🔗 [**Live Demo**](https://swastique-e-clinic-frontend.vercel.app/) &nbsp;|&nbsp; 📦 GitHub Repository
-
-</td>
-<td width="50%" valign="top">
 </tr>
 </table>
 
