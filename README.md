@@ -237,14 +237,7 @@ My personal **portfolio** showcasing my journey, skills, and work.
 ```
 
 <br/>
-## 💬 Quote
 
-<div align="center">
-
-### *"First, solve the problem. Then, write the code."*
-**— John Johnson**
-
-</div>
 
 <br/>
 
